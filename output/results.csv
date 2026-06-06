@@ -1,0 +1,4 @@
+filename,predicted_category,confidence_score,status
+TEST_INVOICE.pdf,Invoice,0.7,Success
+TEST_MEDICAL.pdf,Medical,0.76,Success
+TEST_RESUME.pdf,Resume,0.59,Success
